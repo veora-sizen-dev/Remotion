@@ -47,6 +47,7 @@ export const makeInternalState = ({
 	});
 
 	return {
+		onBackdropBlurFailure: null as (() => void) | null,
 		visibility: Object.assign(new WeakMap<Element, string>(), {
 			backgrounds: new WeakMap<Element, string>(),
 			useVariables: new WeakMap<Element, Map<string, string>>(),
